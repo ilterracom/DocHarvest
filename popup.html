@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DocHarvest Export</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>DocHarvest</h1>
+      <p class="subtitle">Confluence tree export (ZIP)</p>
+
+      <label for="mode">Export mode</label>
+      <select id="mode">
+        <option value="auto" selected>Auto (Markdown or PDF fallback)</option>
+        <option value="markdown">Markdown only</option>
+        <option value="pdf">PDF only</option>
+      </select>
+
+      <button id="exportBtn">Export Current Tree</button>
+
+      <div id="status" class="status">Ready</div>
+      <pre id="log" class="log"></pre>
+
+      <div class="meta">
+        <span>Author: Yauhen Panimatchanka</span>
+        <a href="https://ilerra.com" target="_blank" rel="noopener noreferrer">ILERRA.COM</a>
+      </div>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

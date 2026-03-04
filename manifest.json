@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "DocHarvest Confluence Exporter",
+  "version": "0.1.0",
+  "description": "Export a Confluence page tree into linked Markdown/PDF files. Developed by Yauhen Panimatchanka (ILERRA.COM).",
+  "homepage_url": "https://ilerra.com",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "downloads",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_title": "DocHarvest Export",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
